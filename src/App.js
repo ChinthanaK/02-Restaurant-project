@@ -4,6 +4,7 @@ import MealsSummary from "./components/Meals/MealsSummary";
 import Cart from "./components/Cart/Cart";
 import { useState } from "react";
 
+
 function App() {
   const items = [
     {id:1, itemName:"sushi",description:"finext fish and veggies", price:22.99},
@@ -24,7 +25,7 @@ function App() {
       <MealsSummary />
       <AvaliableMeals meals={items} />
       {show && <Cart onClose={hideCartHandler}/>}
-    </>
+   </>
   );
 }
 

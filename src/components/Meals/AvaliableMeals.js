@@ -8,7 +8,7 @@ const AvaliableMeals = (props) => {
    <Card className = {classes.meals}>
      <ul>
         {props.meals.map((item) =>{
-            return <MealsItem key={item.id} index={item.id} itemName={item.itemName} description={item.description} price={item.price}/>
+            return <MealsItem key={item.id} id={item.id} itemName={item.itemName} description={item.description} price={item.price}/>
         })}
     </ul>
    </Card>

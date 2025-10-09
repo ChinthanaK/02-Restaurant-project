@@ -1,9 +1,14 @@
-import React, { Fragment } from 'react';
+import React, { Fragment, useContext } from 'react';
 import CartIcon from '../Cart/CartIcon';
-import classes from "./HeaderCartButton.module.css"
+import classes from "./HeaderCartButton.module.css";
+import CartContext from '../../store/CartContext';
 
 
 const HeaderCartButton = (props) => {
+     const cartCtx= useContext(CartContext);
+    const numberOfCartItems = cartCtx.cartItems.reduce((currNumber, item) => {
+  return currNumber + item.amount;
+}, 0);
   return ( 
       <Fragment>
         <button className={classes.button} onClick={props.onShowCart}>
@@ -13,7 +18,7 @@ const HeaderCartButton = (props) => {
             </span>
             <span>Your Cart</span>
             <span className={classes.badge}>
-                0
+               {numberOfCartItems}
             </span>
       </button>
       </Fragment>
