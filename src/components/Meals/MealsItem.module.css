@@ -15,24 +15,25 @@
 }
 
 /* form should stay at far right */
-.meal form {
+.meal form{
   display: flex;
-  flex-direction: column;   /* stack Amount/input and button */
-  align-items: flex-end;    /* right-align contents */
+  flex-direction: column;
+  align-items: flex-end;
   gap: 0.5rem;
-  margin-left: auto;        /* push form all the way right */
+  margin-left: auto;
 }
 
-.meal form label {
+.meal form label{
   font-weight: bold;
   font-size: 0.9rem;
+
 }
 
-.meal form input {
+.meal form input{
   width: 3rem;
   text-align: center;
   padding: 4px 6px;
-  font-size: 0.8rem;
   border: 1px solid #ccc;
+  font-size: 0.8rem;
   border-radius: 4px;
 }
