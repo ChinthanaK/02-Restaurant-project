@@ -1,6 +1,7 @@
 import Header from "./components/Layout/Header";
 import AvaliableMeals from "./components/Meals/AvaliableMeals";
 import MealsSummary from "./components/Meals/MealsSummary";
+import Cart from "./components/Cart/Cart";
 
 function App() {
   const items = [
@@ -14,6 +15,7 @@ function App() {
       <Header />
       <MealsSummary />
       <AvaliableMeals meals={items} />
+      <Cart />
     </>
   );
 }

@@ -11,7 +11,7 @@ const MealsItem = ({ itemName, description, price }) => {
         <p>{description}</p>
         <span>${price.toFixed(2)}</span>
        </div>
-       <form action="">
+       <form>
         <label htmlFor="amount">Amount</label>
         <input type="number" name="amount" id="amount" defaultValue={1} />
         <Button>+Add</Button>
