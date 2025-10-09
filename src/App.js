@@ -2,6 +2,7 @@ import Header from "./components/Layout/Header";
 import AvaliableMeals from "./components/Meals/AvaliableMeals";
 import MealsSummary from "./components/Meals/MealsSummary";
 import Cart from "./components/Cart/Cart";
+import { useState } from "react";
 
 function App() {
   const items = [
@@ -10,12 +11,19 @@ function App() {
     {id:3, itemName:"Barbecue Burger", description:"American, raw, meaty", price:12.99},
     {id:4, itemName:"Green Bowl", description:"Healthy... and green...", price:19.99}
   ]
+  const [show, setShow] = useState(false);
+  const showCartHandler = () =>{
+    setShow(true);
+  }
+  const hideCartHandler = () =>{
+    setShow(false);
+  }
   return (
     <>
-      <Header />
+      <Header onShowCart = {showCartHandler}/>
       <MealsSummary />
       <AvaliableMeals meals={items} />
-      <Cart />
+      {show && <Cart onClose={hideCartHandler}/>}
     </>
   );
 }
