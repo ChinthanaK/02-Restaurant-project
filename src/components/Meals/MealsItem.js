@@ -8,7 +8,7 @@ const MealsItem = (props) => {
     const cartCtx = useContext(CartContext);
    const addToCartHandler = (event) =>{
       event.preventDefault();
-      cartCtx.addItem({id:props.id,
+      cartCtx.addItems({id:props.id,
       name:props.itemName,
       price:props.price,
       amount:1})

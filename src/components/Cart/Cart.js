@@ -10,11 +10,11 @@ const Cart = (props) => {
   const hasItems = cartCtx.cartItems.length > 0;
 
   const cartItemRemoveHandler = (id) => {
-    cartCtx.removeItem(id);
+    cartCtx.removeItems(id);
   };
 
   const cartItemAddHandler = (item) => {
-    cartCtx.addItem({ ...item, amount: 1 });
+    cartCtx.addItems({ ...item, amount: 1 });
   };
    const cartItems = (
     <ul className={classes['cart-items']}>
