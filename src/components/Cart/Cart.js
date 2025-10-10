@@ -28,7 +28,6 @@ const Cart = (props) => {
           onRemove={() => cartItemRemoveHandler(item.id)}
           onAdd={() => cartItemAddHandler(item)}
         />
-        {item.name}
         </div>
       ))}
     </ul>
