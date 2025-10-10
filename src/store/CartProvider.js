@@ -40,9 +40,10 @@ const CartProvider = (props) => {
                     amount : existingItem.amount -1
 
                 }
+                updateItems = [...prevItems]
                 updateItems[existingItemIndex] = updateItem; 
             }
-            setTotalAmount((prevTotal) => prevTotal - existingItem.amount);
+            setTotalAmount((prevTotal) => prevTotal - existingItem.price);
             return updateItems;
                
         })

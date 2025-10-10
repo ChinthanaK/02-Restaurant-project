@@ -19,7 +19,7 @@ const Cart = (props) => {
    const cartItems = (
     <ul className={classes['cart-items']}>
       {cartCtx.cartItems.map((item, index) => (
-        <li className={classes['cart-item']}>
+        <div key={index} className={classes['cart-item']}>
         <CartItem
           key={index}
           name={item.name}
@@ -29,15 +29,11 @@ const Cart = (props) => {
           onAdd={() => cartItemAddHandler(item)}
         />
         {item.name}
-        </li>
+        </div>
       ))}
     </ul>
   );
   
-console.log(cartItems);
-  const ids = cartCtx.cartItems.map(item => item.id);
-const duplicates = ids.filter((id, index) => ids.indexOf(id) !== index);
-console.log("Duplicate IDs in cart:", duplicates);
 
   return (
     <Modal onClose={props.onClose}>
